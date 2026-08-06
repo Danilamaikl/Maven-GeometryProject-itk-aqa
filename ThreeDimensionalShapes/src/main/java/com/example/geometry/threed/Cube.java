@@ -15,4 +15,9 @@ public class Cube {
     public double getSurfaceArea() {
         return 6 * side * side;
     }
+
+    // Новый метод: геттер для стороны
+    public double getSide() {
+        return side;
+    }
 }
