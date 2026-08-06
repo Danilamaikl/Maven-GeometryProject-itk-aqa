@@ -15,6 +15,11 @@ public class Main {
         printShape("Triangle", triangle);
 
         double areaM2 = GeometryHelper.cm2ToM2(circle.getArea() * 10000);
+
+        var sphere = new Sphere(3.0);
+        var cube = new Cube(2.0);
+        System.out.printf("Sphere: volume=%.2f, surface=%.2f%n", sphere.getVolume(), sphere.getSurfaceArea());
+        System.out.printf("Cube: volume=%.2f, surface=%.2f%n", cube.getVolume(), cube.getSurfaceArea());
     }
 
     private static void printShape(String name, com.example.geometry.library.Shape2D shape) {
