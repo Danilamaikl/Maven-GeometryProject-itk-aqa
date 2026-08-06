@@ -20,6 +20,12 @@
         </dependency>
     </dependencies>
 
+    <dependency>
+        <groupId>com.example.geometry</groupId>
+        <artifactId>GeometryUtils</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </dependency>
+
     <build>
         <plugins>
             <plugin>
