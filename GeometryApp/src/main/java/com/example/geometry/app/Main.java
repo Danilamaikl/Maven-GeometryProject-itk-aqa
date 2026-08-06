@@ -4,6 +4,11 @@ import com.example.geometry.library.Triangle;
 
 import com.example.geometry.utils.GeometryHelper;
 
+import com.example.geometry.threed.Sphere;
+import com.example.geometry.threed.Cube;
+
+
+
 public class Main {
     public static void main(String[] args) {
         var circle = new Circle(5.0);
