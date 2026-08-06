@@ -2,6 +2,8 @@ import com.example.geometry.library.Circle;
 import com.example.geometry.library.Rectangle;
 import com.example.geometry.library.Triangle;
 
+import com.example.geometry.utils.GeometryHelper;
+
 public class Main {
     public static void main(String[] args) {
         var circle = new Circle(5.0);
@@ -11,6 +13,8 @@ public class Main {
         printShape("Circle", circle);
         printShape("Rectangle", rectangle);
         printShape("Triangle", triangle);
+
+        double areaM2 = GeometryHelper.cm2ToM2(circle.getArea() * 10000);
     }
 
     private static void printShape(String name, com.example.geometry.library.Shape2D shape) {
